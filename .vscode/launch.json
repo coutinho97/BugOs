@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+
+    "configurations": [
+        {
+            "name": "Debug Kernel",
+            "type": "cppdbg",
+            "request": "launch",
+
+            "program": "${workspaceFolder}/build/kernel.elf",
+
+            "cwd": "${workspaceFolder}",
+
+            "MIMode": "gdb",
+
+            "miDebuggerPath": "/usr/bin/gdb",
+
+            "stopAtEntry": true,
+
+            "preLaunchTask": "Build"
+        }
+    ]
+}
